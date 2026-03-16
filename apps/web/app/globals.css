@@ -1,0 +1,32 @@
+@import 'mapbox-gl/dist/mapbox-gl.css';
+@import 'swiper/css';
+@import 'swiper/css/navigation';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #fff7fa;
+  --foreground: #301b21;
+  --card: #ffffff;
+  --accent: #ff9fba;
+  --accent-dark: #ff4a84;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), 'Inter', sans-serif;
+  min-height: 100vh;
+}
+
+@layer base {
+  * {
+    @apply border-pink-100;
+  }
+
+  body {
+    @apply antialiased;
+  }
+}
